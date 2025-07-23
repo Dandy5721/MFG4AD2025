@@ -1,4 +1,4 @@
-# PNAS2025 Reviewing
+# MFG4AD2025 Reviewing
 
 A modular and extendable deep learning training framework that supports:
 - Multiple model types (MLP, GCN, GAN, WGAN and so on ...check the comparative methods in Table 1)
